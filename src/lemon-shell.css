@@ -1,0 +1,30 @@
+.lemon-shell {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+  border-radius: 45%;
+}
+.lemon-shell img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.pet-notes { position: absolute; inset: 0; pointer-events: none; }
+.pet-notes span {
+  position: absolute;
+  bottom: 82%;
+  left: 25%;
+  color: #728462;
+  opacity: 0;
+  font: 600 16px/1 Georgia, serif;
+  --drift: -7px;
+  animation: pet-note 1.25s ease-out both;
+}
+.pet-notes span:nth-child(2) { left: 58%; color: #ad715b; --drift: 8px; animation-delay: .3s; }
+.pet-notes span:nth-child(3) { left: 42%; color: #89738a; --drift: 3px; animation-delay: .6s; }
+@keyframes pet-note {
+  0% { opacity: 0; transform: translateY(4px); }
+  18%, 60% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--drift), -30px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pet-notes span { animation-name: pet-note-fade; }
+}
+@keyframes pet-note-fade { 0%, 100% { opacity: 0; } 25%, 65% { opacity: 1; } }
