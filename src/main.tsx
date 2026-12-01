@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { email, papers, publicationYears, scholar } from './data'
 import { Publication, SelectedPaper } from './Publication'
 import { LemonShell } from './LemonShell'
+import { VisitorStats } from './VisitorStats'
 import { Resume } from './Resume'
 import './index.css'
 
@@ -204,6 +205,7 @@ function App() {
           <span>© 2026 {t('Zihan Guo', '郭子晗')}</span>
           <LemonShell zh={zh}/>
         </div>
+        <VisitorStats zh={zh}/>
         <a href="#home">{t('Back to top', '返回顶部')} ↑</a>
       </footer>
       </main>
