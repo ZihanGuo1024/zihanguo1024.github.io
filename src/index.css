@@ -126,12 +126,8 @@ h2 span { color: var(--rust); }
 .copy svg { width: 13px; height: 13px; }
 footer { display: flex; align-items: center; gap: 12px; justify-content: space-between; padding-block: 4px calc(6px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--rule); color: var(--muted); font-size: 13px; }
 .footer-signature { display: flex; align-items: center; gap: 2px; }
-.visitor-stats { display: inline-flex; align-items: center; gap: 5px; margin-inline-start: auto; min-height: 32px; white-space: nowrap; }
-.visitor-stats img { height: 22px; width: auto; max-width: 104px; object-fit: contain; }
 @media (max-width: 520px) {
   footer { flex-wrap: wrap; gap: 0 8px; font-size: 12px; }
-  .visitor-stats { gap: 3px; }
-  .visitor-stats img { height: 20px; }
 }
 
 @media(max-width:980px){
