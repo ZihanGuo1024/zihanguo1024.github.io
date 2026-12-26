@@ -17,6 +17,43 @@ export type Paper = {
 // ISO dates refer to online publication or the first posted preprint version.
 const publications: Paper[] = [
   {
+    "date": "2026-12-21",
+    "venue": "arXiv",
+    "title": "O-Machine: Asynchronous Agent Harnesses for Persistent Intelligence",
+    "authors": "Xiaohang Nie, Zhengxi Yu, Youling Xiang, Zihan Guo, Hanwen Zhu, Yuanjian Zhou, Weinan Zhang",
+    "url": "https://arxiv.org/abs/2612.34304",
+    "coFirstAuthors": [
+      "Xiaohang Nie",
+      "Zhengxi Yu"
+    ],
+    "correspondingAuthors": [
+      "Yuanjian Zhou",
+      "Weinan Zhang"
+    ],
+    "resources": {
+      "github": "https://github.com/EricSanchezok/o-machine"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "venue": "arXiv",
+    "title": "PAI-Router: A MaaS Platform for Universal Physical AI",
+    "authors": "Hanye Zhao, Feng Jiang, Yang Tang, Zhe Cao, Zhengbang Zhu, Zicai Cui, Zihan Guo, Yukai Wang, Xinyu Li, Yuxiang Zhou, Jisong Cai, Zongbao Dai, Zhi Han, Baole Fang, Haoxiang Ma, Xing Gao, Yang Li, Ming Zhou, Weinan Zhang",
+    "url": "https://arxiv.org/abs/2612.09630",
+    "coFirstAuthors": [
+      "Hanye Zhao",
+      "Feng Jiang",
+      "Yang Tang"
+    ],
+    "correspondingAuthors": [
+      "Ming Zhou",
+      "Weinan Zhang"
+    ],
+    "resources": {
+      "project": "https://pai-router.shlab.org.cn/"
+    }
+  },
+  {
     "date": "2026-11-26",
     "venue": "arXiv",
     "title": "EnRealWorld: 4D World Creation as Agentic Engineering",
@@ -127,7 +164,9 @@ const publications: Paper[] = [
       "Weinan Zhang"
     ],
     "resources": {
-      "github": "https://github.com/ShaoShuai0605/PhysCodeGym"
+      "project": "https://shaoshuai0605.github.io/PhysCodeGym-Project-Page/",
+      "github": "https://github.com/ShaoShuai0605/PhysCodeGym",
+      "dataset": "https://huggingface.co/datasets/ShaoShuai0605/PhysCodeGym"
     }
   },
   {
@@ -157,6 +196,26 @@ const publications: Paper[] = [
     "correspondingAuthors": [
       "Hongfei Fu"
     ]
+  },
+  {
+    "date": "2026-09-29",
+    "venue": "ICML 2026",
+    "title": "Thinking with Geometry: Active Geometry Integration for Spatial Reasoning",
+    "authors": "Haoyuan Li, Qihang Cao, Tao Tang, Kun Xiang, Zihan Guo, Jianhua Han, JiaWang Bian, Hang Xu, Xiaodan Liang",
+    "url": "https://proceedings.mlr.press/v306/li26j.html",
+    "coFirstAuthors": [
+      "Haoyuan Li",
+      "Qihang Cao"
+    ],
+    "correspondingAuthors": [
+      "Xiaodan Liang"
+    ],
+    "resources": {
+      "project": "https://qihangcao.github.io/GeoThinker-Family-Website/",
+      "hf": "https://huggingface.co/papers/2602.06037",
+      "github": "https://github.com/Li-Hao-yuan/GeoThinker",
+      "earlierVersion": "https://arxiv.org/abs/2602.06037"
+    }
   },
   {
     "date": "2026-08-17",
@@ -257,9 +316,9 @@ const publications: Paper[] = [
   },
   {
     "date": "2026-06-04",
-    "venue": "arXiv",
+    "venue": "AAAI 2027 (accepted)",
     "title": "LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents",
-    "authors": "Aofan Yu, Chenyu Zhou, Tianyi Xu, Zihan Guo, Rong Shan, Zhihui Fu, Jun Wang, Weiwen Liu, Yong Yu, Weinan Zhang, Jianghao Lin",
+    "authors": "Aofan Yu, Chenyu Zhou, Tianyi Xu, Zihan Guo, Rong Shan, Zhihui Fu, Jun Wang, Weiwen Liu, Jianghao Lin",
     "url": "https://arxiv.org/abs/2606.06087",
     "coFirstAuthors": [
       "Aofan Yu",
@@ -268,7 +327,6 @@ const publications: Paper[] = [
     "correspondingAuthors": [
       "Jun Wang",
       "Weiwen Liu",
-      "Weinan Zhang",
       "Jianghao Lin"
     ],
     "resources": {
@@ -341,7 +399,7 @@ const publications: Paper[] = [
   },
   {
     "date": "2026-03-06",
-    "venue": "arXiv",
+    "venue": "Stanford Journal of AI/Web3 Law and Policy (forthcoming)",
     "title": "Distributed Legal Infrastructure for a Trustworthy Agentic Web",
     "authors": "Tomer Jordi Chaffer, Victor Jiawei Zhang, Sante Dino Facchini, Botao Amber Hu, Helena Rong, Zihan Guo, Xisen Wang, Carlos Santana, Giovanni De Gasperis",
     "url": "https://arxiv.org/abs/2603.06884",
@@ -366,25 +424,6 @@ const publications: Paper[] = [
     ],
     "resources": {
       "github": "https://github.com/SII-Holos/awcp"
-    }
-  },
-  {
-    "date": "2026-02-05",
-    "venue": "arXiv",
-    "title": "Thinking with Geometry: Active Geometry Integration for Spatial Reasoning",
-    "authors": "Haoyuan Li, Qihang Cao, Tao Tang, Kun Xiang, Zihan Guo, Jianhua Han, JiaWang Bian, Hang Xu, Xiaodan Liang",
-    "url": "https://arxiv.org/abs/2602.06037",
-    "coFirstAuthors": [
-      "Haoyuan Li",
-      "Qihang Cao"
-    ],
-    "correspondingAuthors": [
-      "Xiaodan Liang"
-    ],
-    "resources": {
-      "project": "https://qihangcao.github.io/GeoThinker-Family-Website/",
-      "hf": "https://huggingface.co/papers/2602.06037",
-      "github": "https://github.com/Li-Hao-yuan/GeoThinker"
     }
   },
   {
